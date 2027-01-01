@@ -3,11 +3,12 @@ import { motion } from "framer-motion";
 import { useLanguage } from "../i18n/LanguageContext";
 
 const groupKeys = [
-  { key: "frontend", items: ["React", "Next.js", "TypeScript", "Tailwind", "Framer Motion", "Vite"] },
-  { key: "backend",  items: ["Node.js", "Express", "tRPC", "REST", "GraphQL", "Feathers"] },
+  { key: "frontend", items: ["React", "Next.js", "TypeScript", "Vue", "Nuxt", "SvelteKit", "Tailwind", "Vite"] },
+  { key: "backend",  items: ["Node.js", "Express", "FeathersJS", "Python", "FastAPI", "REST APIs"] },
   { key: "data",     items: ["PostgreSQL", "MongoDB", "Prisma", "Redis", "Drizzle", "MySQL"] },
+  { key: "ai", items: ["LLM integration", "MCP", "AI-powered applications", "RAG"] },
   { key: "web3",     items: ["Solidity", "Solana", "Ethers", "Wallet adapters", "On-chain UX"] },
-  { key: "devops",   items: ["Git", "Docker", "AWS", "Vercel", "CI/CD", "Playwright"] },
+  { key: "devops",   items: ["Git", "Docker", "Redis", "MinIO", "Netlify", "Vercel", "CI/CD", "Playwright"] },
 ];
 
 export function Skills() {

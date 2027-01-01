@@ -14,6 +14,7 @@ export function Nav() {
   const links = [
     { href: "#work", label: t("nav.work") },
     { href: "#about", label: t("nav.about") },
+    { href: "#experience", label: t("nav.experience") },
     { href: "#skills", label: t("nav.skills") },
     { href: "#contact", label: t("nav.contact") },
   ];
@@ -27,10 +28,10 @@ export function Nav() {
             onClick={() => setOpen(false)}
             className="font-display font-semibold tracking-tight text-base md:text-lg"
           >
-            Sammy<span className="text-[var(--accent)]">.</span>
+            Sammyy<span className="text-[var(--accent)]">.</span>
           </a>
 
-          <div className="hidden md:flex items-center gap-8 text-sm text-[var(--ink-muted)]">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-8 text-sm text-[var(--ink-muted)]">
             {links.map((l) => (
               <a key={l.href} href={l.href} className="hover:text-[var(--ink)] transition-colors">
                 {l.label}
@@ -50,7 +51,7 @@ export function Nav() {
 
             <button
               onClick={() => setOpen(!open)}
-              className="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 rounded-full border hairline-strong"
+              className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 rounded-full border hairline-strong"
               aria-label="Toggle menu"
             >
               <motion.span
@@ -73,7 +74,7 @@ export function Nav() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden fixed inset-0 top-14 z-40 bg-[var(--bg)] flex flex-col"
+            className="lg:hidden fixed inset-0 top-14 md:top-16 z-40 overflow-y-auto bg-[var(--bg)] flex flex-col"
           >
             <div className="flex flex-col px-6 pt-12 pb-10 gap-2">
               {links.map((l, i) => (
@@ -84,7 +85,7 @@ export function Nav() {
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: i * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                  className="font-display text-5xl tracking-tightest border-b hairline py-5 hover:text-[var(--accent)] transition-colors"
+                  className="font-display text-3xl sm:text-4xl tracking-tightest border-b hairline py-4 hover:text-[var(--accent)] transition-colors"
                 >
                   {l.label}
                 </motion.a>
@@ -108,7 +109,7 @@ export function Nav() {
             </div>
 
             <div className="mt-auto px-6 pb-8 font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-faint)] flex justify-between">
-              <span>// SAMMY</span>
+              <span>// SAMMYY</span>
               <span>Lahore · GMT+5</span>
             </div>
           </motion.div>

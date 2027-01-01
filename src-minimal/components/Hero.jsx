@@ -4,11 +4,11 @@ import { Marquee } from "./Marquee";
 import { MagneticButton } from "./MagneticButton";
 import { useLanguage } from "../i18n/LanguageContext";
 
-const NAME = "SAMMY";
+const NAME = "SAMMYY";
 
 function SlidingChars({ text }) {
   return (
-    <span className="inline-flex">
+    <span dir="ltr" className="inline-flex">
       {text.split("").map((ch, i) => (
         <span key={i} className="char-mask">
           <span
@@ -45,7 +45,7 @@ export function Hero() {
           </motion.p>
         </div>
 
-        <h1 className="font-display font-semibold tracking-tightest text-[26vw] md:text-[14rem] leading-[0.9] mb-2">
+        <h1 aria-label="Sammyy" className="font-display font-semibold tracking-tightest text-[21vw] md:text-[clamp(6rem,13vw,13rem)] leading-[0.9] mb-2">
           <SlidingChars text={NAME} />
         </h1>
 
@@ -106,7 +106,7 @@ export function Hero() {
         <Marquee
           items={[
             "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL",
-            "Tailwind", "Solidity", "Solana", "Prisma", "MongoDB",
+            "SvelteKit", "FastAPI", "MCP", "Docker", "MongoDB",
           ]}
         />
       </motion.div>

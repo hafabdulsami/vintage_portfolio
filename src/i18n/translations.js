@@ -4,6 +4,7 @@ export const translations = {
       home: "Home",
       projects: "Work",
       skills: "About",
+      experience: "Experience",
       contact: "Contact",
       hireMe: "Resume",
     },
@@ -20,8 +21,8 @@ export const translations = {
       seeWork: "View selected work",
       letsTalk: "Get in touch",
       currently: "// Currently",
-      currently1: "Building Establo (Solana)",
-      currently2: "Open to senior FS roles",
+      currently1: "Building Counterpoint POS (in development)",
+      currently2: "Open to full-stack roles",
       currently3: "Based in Lahore, PK · GMT+5",
       scroll: "Scroll",
     },
@@ -41,7 +42,7 @@ export const translations = {
       khalidBook: {
         title: "KhalidBook",
         description:
-          "Multi-tenant accounting platform serving 50+ companies and 100K+ transactions.",
+          "I built an inventory and operations management system for Khalid Book Depot, supporting day-to-day business workflows and internal administration.",
         stats: { companies: "Companies", transactions: "Transactions" },
       },
       scienceSociety: {
@@ -53,13 +54,13 @@ export const translations = {
       heartlandRehab: {
         title: "Heartland Rehab",
         description:
-          "Patient and appointment management for a Singapore physiotherapy clinic.",
+          "I developed an e-commerce platform for Heartland Rehab, a physiotherapy clinic, with product management, blog functionality and an administrative dashboard.",
         stats: { patients: "Patients", appointments: "Appointments" },
       },
       establo: {
         title: "Establo (EUSD)",
         description:
-          "DeFi dashboard for a dual-backed stablecoin on Solana, $50M+ TVL.",
+          "A DeFi dashboard for a dual-backed stablecoin on Solana, providing mint, redeem and stake workflows with live pricing and on-chain transaction confirmation.",
         stats: { tvl: "TVL", transactions: "Transactions" },
       },
     },
@@ -72,7 +73,7 @@ export const translations = {
       heading2: "the whole thing",
       heading2Tail: ".",
       paragraph:
-        "I'm Abdul Sami — a full-stack engineer with 4+ years building production web apps for startups, agencies, and Web3 teams. I'm comfortable across the stack: React/Next on the front, Node/Postgres on the back, and the deploy pipeline that ships it. I care about boring fundamentals — types, tests, indexes, observability — and writing code teams can read in two years.",
+        "I'm Abdul Sami — a full-stack engineer with 3+ years building production web apps for startups, agencies, and Web3 teams. I'm comfortable across the stack: React/Next on the front, Node/Postgres on the back, and the deploy pipeline that ships it. I care about boring fundamentals — types, tests, indexes, observability — and writing code teams can read in two years.",
       stats: {
         years: "yrs shipping",
         products: "products live",
@@ -93,13 +94,13 @@ export const translations = {
       heading2Accent: "build",
       heading2Tail: " it.",
       subtitle:
-        "Currently taking on senior full-stack contracts and select product engineering roles for Q2 2024.",
+        "Open to remote full-time and freelance work.",
       emailMe: "abdulsami699@gmail.com",
       schedule: "Schedule a 30-min call",
       elsewhere: "// Elsewhere",
     },
     footer: {
-      built: "© 2024 Sammy · built with React + Vite",
+      built: "© 2027 Sammyy · built with React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {
@@ -112,6 +113,7 @@ export const translations = {
       home: "Accueil",
       projects: "Projets",
       skills: "À propos",
+      experience: "Expérience",
       contact: "Contact",
       hireMe: "CV",
     },
@@ -128,8 +130,8 @@ export const translations = {
       seeWork: "Voir mes projets",
       letsTalk: "Me contacter",
       currently: "// Actuellement",
-      currently1: "Je construis Establo (Solana)",
-      currently2: "Ouvert aux postes seniors FS",
+      currently1: "Développement de Counterpoint POS",
+      currently2: "Ouvert aux postes full-stack",
       currently3: "Basé à Lahore, PK · GMT+5",
       scroll: "Défiler",
     },
@@ -149,7 +151,7 @@ export const translations = {
       khalidBook: {
         title: "KhalidBook",
         description:
-          "Plateforme comptable multi-tenant pour 50+ entreprises et 100K+ transactions.",
+          "J’ai développé un système de gestion des stocks et des opérations pour Khalid Book Depot, couvrant les workflows internes et l’administration quotidienne.",
         stats: { companies: "Entreprises", transactions: "Transactions" },
       },
       scienceSociety: {
@@ -161,13 +163,13 @@ export const translations = {
       heartlandRehab: {
         title: "Heartland Rehab",
         description:
-          "Gestion patients et rendez-vous pour une clinique de physiothérapie à Singapour.",
+          "J’ai développé une plateforme e-commerce pour la clinique de physiothérapie Heartland Rehab, avec gestion des produits, blog et tableau de bord d’administration.",
         stats: { patients: "Patients", appointments: "Rendez-vous" },
       },
       establo: {
         title: "Establo (EUSD)",
         description:
-          "Tableau de bord DeFi pour un stablecoin à double garantie sur Solana, $50M+ TVL.",
+          "Un dashboard DeFi pour un stablecoin à double garantie sur Solana, avec des workflows de mint, redeem et stake, une tarification en direct et la confirmation on-chain.",
         stats: { tvl: "TVL", transactions: "Transactions" },
       },
     },
@@ -180,7 +182,7 @@ export const translations = {
       heading2: "tout le périmètre",
       heading2Tail: ".",
       paragraph:
-        "Je suis Abdul Sami — ingénieur full-stack avec 4+ années à construire des apps web en production pour startups, agences et équipes Web3. À l'aise sur toute la pile : React/Next côté front, Node/Postgres côté back, et le pipeline de déploiement qui livre. Je tiens aux fondamentaux ennuyeux — types, tests, index, observabilité — et au code lisible par une équipe deux ans plus tard.",
+        "Je suis Abdul Sami — ingénieur full-stack avec plus de trois années à construire des apps web en production pour startups, agences et équipes Web3. À l'aise sur toute la pile : React/Next côté front, Node/Postgres côté back, et le pipeline de déploiement qui livre. Je tiens aux fondamentaux ennuyeux — types, tests, index, observabilité — et au code lisible par une équipe deux ans plus tard.",
       stats: {
         years: "ans de prod",
         products: "produits en prod",
@@ -201,13 +203,13 @@ export const translations = {
       heading2Accent: "construit",
       heading2Tail: ".",
       subtitle:
-        "Disponible pour des contrats full-stack seniors et des postes d'ingénierie produit sélectionnés pour le T2 2024.",
+        "Ouvert aux postes à distance et aux missions freelance.",
       emailMe: "abdulsami699@gmail.com",
       schedule: "Planifier un appel de 30 min",
       elsewhere: "// Ailleurs",
     },
     footer: {
-      built: "© 2024 Sammy · construit avec React + Vite",
+      built: "© 2027 Sammyy · construit avec React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {
@@ -220,6 +222,7 @@ export const translations = {
       home: "الرئيسية",
       projects: "الأعمال",
       skills: "حول",
+      experience: "الخبرة",
       contact: "تواصل",
       hireMe: "السيرة الذاتية",
     },
@@ -236,8 +239,8 @@ export const translations = {
       seeWork: "شاهد أعمالي",
       letsTalk: "تواصل معي",
       currently: "// حالياً",
-      currently1: "أبني Establo (Solana)",
-      currently2: "متاح لأدوار سينيور متكاملة",
+      currently1: "أطور Counterpoint POS",
+      currently2: "متاح لأدوار التطوير المتكامل",
       currently3: "أقيم في لاهور، باكستان · GMT+5",
       scroll: "مرر",
     },
@@ -256,7 +259,7 @@ export const translations = {
       khalidBook: {
         title: "KhalidBook",
         description:
-          "منصة محاسبة متعددة المستأجرين لأكثر من 50 شركة و100K+ معاملة.",
+          "طورت نظاماً لإدارة المخزون والعمليات لمكتبة Khalid Book Depot، لدعم سير العمل اليومي والإدارة الداخلية.",
         stats: { companies: "الشركات", transactions: "المعاملات" },
       },
       scienceSociety: {
@@ -266,13 +269,13 @@ export const translations = {
       },
       heartlandRehab: {
         title: "Heartland Rehab",
-        description: "إدارة المرضى والمواعيد لعيادة علاج طبيعي في سنغافورة.",
+        description: "طورت منصة تجارة إلكترونية لعيادة العلاج الطبيعي Heartland Rehab، تشمل إدارة المنتجات والمدونة ولوحة الإدارة.",
         stats: { patients: "المرضى", appointments: "المواعيد" },
       },
       establo: {
         title: "Establo (EUSD)",
         description:
-          "لوحة تحكم DeFi لعملة مستقرة مزدوجة الضمان على Solana بـ $50M+ TVL.",
+          "لوحة DeFi لعملة مستقرة مزدوجة الضمان على Solana، توفر عمليات mint وredeem وstake مع الأسعار المباشرة وتأكيد المعاملات على السلسلة.",
         stats: { tvl: "TVL", transactions: "المعاملات" },
       },
     },
@@ -285,7 +288,7 @@ export const translations = {
       heading2: "النطاق بأكمله",
       heading2Tail: ".",
       paragraph:
-        "أنا عبد السامي — مهندس متكامل بأكثر من 4 سنوات في بناء تطبيقات ويب إنتاجية للشركات الناشئة والوكالات وفرق Web3. أتقن جميع أجزاء النظام: React/Next في الواجهة، Node/Postgres في الخلفية، وخط نشر يعمل بثبات. أهتم بالأساسيات — الأنواع والاختبارات والفهارس والمراقبة — وكتابة كود يستطيع الفريق قراءته بعد عامين.",
+        "أنا عبد السامي — مهندس متكامل بأكثر من ثلاث سنوات في بناء تطبيقات ويب إنتاجية للشركات الناشئة والوكالات وفرق Web3. أتقن جميع أجزاء النظام: React/Next في الواجهة، Node/Postgres في الخلفية، وخط نشر يعمل بثبات. أهتم بالأساسيات — الأنواع والاختبارات والفهارس والمراقبة — وكتابة كود يستطيع الفريق قراءته بعد عامين.",
       stats: {
         years: "سنوات إنتاج",
         products: "منتجات حية",
@@ -306,13 +309,13 @@ export const translations = {
       heading2Accent: "ببنائه",
       heading2Tail: ".",
       subtitle:
-        "أقبل حالياً عقود full-stack سينيور وأدوار هندسة منتجات مختارة للربع الثاني 2024.",
+        "متاح للعمل عن بعد بدوام كامل أو العمل الحر.",
       emailMe: "abdulsami699@gmail.com",
       schedule: "احجز مكالمة 30 دقيقة",
       elsewhere: "// روابط أخرى",
     },
     footer: {
-      built: "© 2024 سامي · مبني بـ React + Vite",
+      built: "© 2027 SAMMYY · مبني بـ React + Vite",
       location: "لاهور، باكستان · GMT+5",
     },
     aria: {
@@ -325,6 +328,7 @@ export const translations = {
       home: "Home",
       projects: "Lavori",
       skills: "Chi sono",
+      experience: "Esperienza",
       contact: "Contatti",
       hireMe: "CV",
     },
@@ -341,8 +345,8 @@ export const translations = {
       seeWork: "Vedi i progetti",
       letsTalk: "Contattami",
       currently: "// Al momento",
-      currently1: "Sto costruendo Establo (Solana)",
-      currently2: "Aperto a ruoli senior FS",
+      currently1: "Sviluppo Counterpoint POS",
+      currently2: "Aperto a ruoli full-stack",
       currently3: "Con base a Lahore, PK · GMT+5",
       scroll: "Scorri",
     },
@@ -362,7 +366,7 @@ export const translations = {
       khalidBook: {
         title: "KhalidBook",
         description:
-          "Piattaforma di contabilità multi-tenant per 50+ aziende e 100K+ transazioni.",
+          "Ho sviluppato un sistema di inventario e gestione operativa per Khalid Book Depot, a supporto delle attività quotidiane e dell'amministrazione interna.",
         stats: { companies: "Aziende", transactions: "Transazioni" },
       },
       scienceSociety: {
@@ -374,13 +378,13 @@ export const translations = {
       heartlandRehab: {
         title: "Heartland Rehab",
         description:
-          "Gestione pazienti e appuntamenti per una clinica di fisioterapia a Singapore.",
+          "Ho sviluppato una piattaforma e-commerce per Heartland Rehab, clinica di fisioterapia, con gestione prodotti, blog e dashboard amministrativa.",
         stats: { patients: "Pazienti", appointments: "Appuntamenti" },
       },
       establo: {
         title: "Establo (EUSD)",
         description:
-          "Dashboard DeFi per una stablecoin a doppia garanzia su Solana, $50M+ TVL.",
+          "Dashboard DeFi per una stablecoin con doppia garanzia su Solana, con flussi di mint, redeem e stake, prezzi in tempo reale e conferma on-chain.",
         stats: { tvl: "TVL", transactions: "Transazioni" },
       },
     },
@@ -393,7 +397,7 @@ export const translations = {
       heading2: "tutto il perimetro",
       heading2Tail: ".",
       paragraph:
-        "Sono Abdul Sami — ingegnere full-stack con 4+ anni nel costruire web app in produzione per startup, agenzie e team Web3. Sono a mio agio su tutto lo stack: React/Next sul front, Node/Postgres sul back e la pipeline di deploy che porta in produzione. Mi sta a cuore la noia dei fondamentali — tipi, test, indici, osservabilità — e codice leggibile da un team due anni dopo.",
+        "Sono Abdul Sami — ingegnere full-stack con oltre tre anni nel costruire web app in produzione per startup, agenzie e team Web3. Sono a mio agio su tutto lo stack: React/Next sul front, Node/Postgres sul back e la pipeline di deploy che porta in produzione. Mi sta a cuore la noia dei fondamentali — tipi, test, indici, osservabilità — e codice leggibile da un team due anni dopo.",
       stats: {
         years: "anni in prod",
         products: "prodotti in prod",
@@ -414,13 +418,13 @@ export const translations = {
       heading2Accent: "costruiamo",
       heading2Tail: ".",
       subtitle:
-        "Attualmente disponibile per contratti full-stack senior e ruoli di product engineering selezionati per il Q2 2024.",
+        "Disponibile per ruoli da remoto e contratti freelance.",
       emailMe: "abdulsami699@gmail.com",
       schedule: "Prenota una call di 30 min",
       elsewhere: "// Altrove",
     },
     footer: {
-      built: "© 2024 Sammy · costruito con React + Vite",
+      built: "© 2027 Sammyy · costruito con React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {

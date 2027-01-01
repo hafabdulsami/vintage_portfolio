@@ -32,7 +32,7 @@ export const LoadingScreen = ({ onComplete }) => {
       />
 
       <div className="absolute top-6 left-6 right-6 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.35em] text-[var(--ink-faint)]">
-        <span>// SAMMY</span>
+        <span>// SAMMYY</span>
         <span>Lahore · GMT+5</span>
       </div>
 

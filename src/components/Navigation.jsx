@@ -12,6 +12,7 @@ export const Navigation = ({ onNavigate }) => {
     { label: t("nav.home"), section: "home" },
     { label: t("nav.projects"), section: "projects" },
     { label: t("nav.skills"), section: "skills" },
+    { label: t("nav.experience"), section: "experience" },
     { label: t("nav.contact"), section: "contact" },
   ];
 
@@ -23,7 +24,7 @@ export const Navigation = ({ onNavigate }) => {
 
   // Track active section using IntersectionObserver
   useEffect(() => {
-    const ids = ["home", "projects", "skills", "contact"];
+    const ids = ["home", "projects", "skills", "experience", "contact"];
     const elements = ids
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -73,7 +74,7 @@ export const Navigation = ({ onNavigate }) => {
             className="w-2 h-2 rounded-full bg-lime pulse-lime"
           />
           <span className="font-display text-base md:text-lg font-bold tracking-tighter text-white inline-flex">
-            {"SAMMY".split("").map((ch, i) => (
+            {"SAMMYY".split("").map((ch, i) => (
               <motion.span
                 key={i}
                 initial={{ y: 18, opacity: 0 }}

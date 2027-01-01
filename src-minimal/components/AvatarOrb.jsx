@@ -24,7 +24,7 @@ export function AvatarOrb() {
         </div>
 
         <div className="absolute top-4 right-4 font-mono text-[10px] text-[var(--ink-faint)]">
-          ~/sammy
+          ~/sammyy
         </div>
 
         <div className="absolute bottom-4 left-4 right-4 font-mono text-[11px] text-[var(--ink-muted)] space-y-1">

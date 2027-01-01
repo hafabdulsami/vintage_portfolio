@@ -210,7 +210,7 @@ export const Contact = () => {
               <RotatingBadge
                 href={`mailto:${t("contact.emailMe")}`}
                 ariaLabel={`Email ${t("contact.emailMe")}`}
-                text="EMAIL SAMMY · AVAILABLE NOW · "
+                text="EMAIL SAMMYY · AVAILABLE NOW · "
                 size={220}
               />
             </div>

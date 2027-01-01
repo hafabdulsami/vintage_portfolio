@@ -6,6 +6,7 @@ import { CursorFollower } from "./components/CursorFollower";
 import { Navigation } from "./components/Navigation";
 import { Hero } from "./components/Hero";
 import { ProjectsSection } from "./components/ProjectsSection";
+import { Experience } from "../src-minimal/components/Experience";
 import { SkillsSection } from "./components/SkillsSection";
 import { Contact } from "./components/Contact";
 import { LanguageSwitcher } from "./components/LanguageSwitcher";
@@ -13,7 +14,7 @@ import { LanguageSwitcher } from "./components/LanguageSwitcher";
 import { useLanguage } from "./i18n/LanguageContext";
 
 function App() {
-  const { dir } = useLanguage();
+  const { dir, language } = useLanguage();
   const { scrollYProgress } = useScroll();
 
   const navigateToSection = (section) => {
@@ -52,6 +53,7 @@ function App() {
           <ProjectsSection />
           <div className="section-divider" />
           <SkillsSection />
+          <Experience language={language} />
           <div className="section-divider" />
           <Contact />
         </main>

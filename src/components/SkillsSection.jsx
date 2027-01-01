@@ -101,7 +101,7 @@ export const SkillsSection = () => {
               className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4 text-white"
             >
               {[
-                { v: 4, suffix: "+", l: t("about.stats.years") },
+                { v: 3, suffix: "+", l: t("about.stats.years") },
                 { v: 12, suffix: "+", l: t("about.stats.products") },
                 { v: 5, suffix: "", l: t("about.stats.languages") },
               ].map((s, i, arr) => (

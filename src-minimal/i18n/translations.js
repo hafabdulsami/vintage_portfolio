@@ -4,13 +4,14 @@ export const translations = {
       work: "Work",
       about: "About",
       skills: "Skills",
+      experience: "Experience",
       contact: "Contact",
       resume: "Resume",
     },
     hero: {
       eyebrow: "// Full-Stack Engineer · Lahore, PK · GMT+5",
       subtitle:
-        "I build production web apps end to end — from React on the front to Node and Postgres on the back. Three years deep, shipping with care.",
+        "I build full-stack SaaS and AI-powered applications with React, Next.js, TypeScript, Node.js and PostgreSQL. Three-plus years of combined freelance and professional experience.",
       viewWork: "View selected work",
       getInTouch: "Get in touch",
       available: "Available for freelance & full-time roles",
@@ -27,8 +28,8 @@ export const translations = {
     },
     about: {
       eyebrow: "// 3+ years · shipping production",
-      p1: "I'm Abdul Sami — a full-stack engineer based in Lahore, Pakistan, with three years of experience building production web apps for startups, agencies, and Web3 teams.",
-      p2: "I'm comfortable across the stack — React and Next.js on the front, Node and Postgres on the back, and the deploy pipeline that ships it to production. I've worked on DeFi dashboards moving real money, multi-tenant SaaS handling thousands of transactions, and healthcare tools where correctness isn't negotiable.",
+      p1: "I'm Abdul Sami, a full-stack software engineer based in Lahore, Pakistan, with 3+ years of combined freelance and professional experience.",
+      p2: "I build production web applications, from AI-powered learning and subscription workflows to complex business systems. I work across the frontend, backend, databases and deployment.",
       p3: "What I care about most: the boring fundamentals. Types, tests, indexes, observability. Code that a teammate can read in two years and immediately understand.",
       yrsLabel: "yrs shipping",
       productsLabel: "products live",
@@ -49,13 +50,13 @@ export const translations = {
       builtWith: "Built with",
       live: "View live",
       correctia: {
-        tagline: "AI learning platform · EdTech",
-        p1: "An AI-powered learning platform where teachers spin up full educational apps in minutes — pick one of 9 exercise types (quizzes, flashcards, drag-drop, geometry, audio fill-in-blanks, hierarchical trees, math equations, image-based, speak-the-answer), and the platform generates contextual questions on demand through a multi-model OpenRouter chain (Grok → Claude → Gemini → GPT) with automatic fallback. Students browse published apps, run sessions, get instant feedback, and progress through a Silver-to-Master badge system.",
-        p2: "Built on SvelteKit with Svelte 5 runes and Prisma over Postgres — 26 models spanning users, apps, sessions, a Stripe-integrated wallet, and a pay-per-pack billing system. Question generation runs in pg-boss background workers so teachers don't sit and wait, and every AI call is screened through Google ModelArmor for content safety. The hardest part was making one generation pipeline robust across 9 wildly different exercise schemas — each type has its own generator, validator, and student-side renderer driven from a shared template config.",
+        tagline: "AI French learning platform · EdTech",
+        p1: "Correctia helps teachers create classes and share French homework. Students receive AI-powered grammar corrections, writing suggestions and personalized feedback.",
+        p2: "I contributed to the AI writing features and Stripe subscription workflows using SvelteKit, Node.js and FastAPI. The platform serves 300+ registered users.",
       },
       establo: {
         tagline: "DeFi dashboard · Solana",
-        p1: "A production DeFi dashboard for a dual-backed stablecoin on Solana, currently sitting at over $50M in total value locked. The interface lets users mint, redeem, and stake EUSD against multiple collateral types in a single flow, with live oracle pricing and on-chain transaction confirmation.",
+        p1: "A DeFi dashboard for a dual-backed stablecoin on Solana, providing mint, redeem and stake workflows with live pricing and on-chain transaction confirmation.",
         p2: "I built the front-end in Next.js with Tailwind, integrated the Solana wallet adapter for transaction signing, and wired the dashboard to indexed on-chain data so balances and TVL update without page reloads. The hardest part was making the multi-step mint/redeem flow feel as frictionless as a regular fintech app, despite the underlying RPC complexity.",
       },
       avatarverse: {
@@ -64,9 +65,9 @@ export const translations = {
         p2: "On the front-end I used React with a lightweight 3D viewer for the avatars and a wallet integration that supports multiple providers. I learned a lot about gas estimation, transaction failure recovery, and designing UX for users who have never signed an on-chain transaction before.",
       },
       khalidbook: {
-        tagline: "Multi-tenant accounting · SaaS",
-        p1: "A multi-tenant accounting platform serving 50+ companies and 100K+ transactions, with role-based permissions, double-entry ledgers, and per-tenant data isolation at the database layer. The product handles real businesses' books, so correctness was non-negotiable.",
-        p2: "Built the front-end in React with React Query for caching, and the back-end in Node with REST endpoints validated end to end. Spent a lot of time on the report generation pipeline — turning thousands of journal entries into clean P&L and balance sheet PDFs that accountants actually trust.",
+        tagline: "Inventory & operations · Business software",
+        p1: "I built an inventory and operations management system for Khalid Book Depot, supporting day-to-day business workflows and internal administration.",
+        p2: "The project brought practical business requirements into a web application, with a focus on maintainable interfaces and efficient data handling.",
       },
       uetss: {
         tagline: "Membership & events · Community",
@@ -74,16 +75,17 @@ export const translations = {
         p2: "I shipped this on Next.js with MongoDB for flexibility around the evolving event schema, and deployed on Vercel so the team could push updates between events without me being on call. The site has handled multiple registration spikes during major event launches without dropping a request.",
       },
       heartland: {
-        tagline: "Patient management · Healthcare",
-        p1: "A patient and appointment management system for a Singapore physiotherapy clinic — calendar booking, patient records, treatment notes, and a clinician-facing dashboard, all built around how the staff actually work day to day.",
-        p2: "Used React with MUI on the front for fast iteration with the clinic's owner, and an Express back-end backed by a relational store for patient data. I spent more time talking to the physios than writing code, and that's what made the product land — the calendar reflects how their day really flows, not how a generic SaaS thinks it should.",
+        tagline: "E-commerce · Healthcare",
+        p1: "I developed an e-commerce platform for Heartland Rehab, a physiotherapy clinic, with product management, blog functionality and an administrative dashboard.",
+        p2: "The project supported the clinic's online product and content workflows.",
       },
     },
     skills: {
       eyebrow: "// Tech I reach for",
       intro:
-        "Tools I use day to day. None of these are for show — every one of them has shipped something to production.",
+        "Technologies and engineering practices I use across product development, AI integrations and deployment.",
       groups: {
+        ai: "AI & LLM",
         frontend: "Frontend",
         backend: "Backend",
         data: "Data",
@@ -95,7 +97,7 @@ export const translations = {
       intro:
         "Open to freelance contracts and full-time roles. The fastest way to reach me is email.",
       elsewhere: "// Elsewhere",
-      footer: "© 2026 SAMMY · built with React + Vite",
+      footer: "© 2027 SAMMYY · built with React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {
@@ -108,13 +110,14 @@ export const translations = {
       work: "Projets",
       about: "À propos",
       skills: "Compétences",
+      experience: "Expérience",
       contact: "Contact",
       resume: "CV",
     },
     hero: {
       eyebrow: "// Ingénieur Full-Stack · Lahore, PK · GMT+5",
       subtitle:
-        "Je construis des applications web de production de bout en bout — de React côté front à Node et Postgres côté back. Trois ans d'expérience, livrés avec soin.",
+        "Je développe des applications SaaS et des produits intégrant l’IA avec React, Next.js, TypeScript, Node.js et PostgreSQL. Plus de trois ans d’expérience professionnelle et freelance cumulée.",
       viewWork: "Voir mes projets",
       getInTouch: "Me contacter",
       available: "Disponible pour freelance et postes à temps plein",
@@ -131,8 +134,8 @@ export const translations = {
     },
     about: {
       eyebrow: "// 3+ ans · production",
-      p1: "Je suis Abdul Sami — ingénieur full-stack basé à Lahore, au Pakistan, avec trois ans d'expérience à construire des applications web de production pour startups, agences et équipes Web3.",
-      p2: "À l'aise sur toute la pile — React et Next.js côté front, Node et Postgres côté back, et la pipeline de déploiement qui livre. J'ai travaillé sur des dashboards DeFi qui déplacent de l'argent réel, du SaaS multi-tenant gérant des milliers de transactions, et des outils de santé où la fiabilité n'est pas négociable.",
+      p1: "Je suis Abdul Sami, ingénieur logiciel full-stack basé à Lahore, au Pakistan, avec plus de trois ans d’expérience professionnelle et freelance cumulée.",
+      p2: "Je construis des applications web en production, de l’apprentissage par IA et des abonnements aux systèmes métier complexes, du frontend au déploiement.",
       p3: "Ce qui me tient à cœur : les fondamentaux ennuyeux. Les types, les tests, les index, l'observabilité. Du code qu'un coéquipier peut lire deux ans plus tard et comprendre immédiatement.",
       yrsLabel: "ans en prod",
       productsLabel: "produits en ligne",
@@ -153,13 +156,13 @@ export const translations = {
       builtWith: "Construit avec",
       live: "Voir en ligne",
       correctia: {
-        tagline: "Plateforme d'apprentissage IA · EdTech",
-        p1: "Une plateforme d'apprentissage interactive propulsée par l'IA où les enseignants créent des applis éducatives complètes en quelques minutes — au choix parmi 9 types d'exercices (quiz, flashcards, glisser-déposer, géométrie, audio à trous, arbres hiérarchiques, équations, image, oral), avec génération de questions contextuelles à la demande via une chaîne multi-modèles OpenRouter (Grok → Claude → Gemini → GPT) et basculement automatique. Les élèves parcourent les apps publiées, lancent des sessions, reçoivent un feedback instantané, et progressent dans un système de badges allant de Silver à Master.",
-        p2: "Construit sur SvelteKit avec les runes de Svelte 5 et Prisma sur Postgres — 26 modèles couvrant utilisateurs, apps, sessions, un wallet intégré à Stripe, et une facturation au pack. La génération de questions tourne en arrière-plan via pg-boss pour que les profs n'attendent pas, et chaque appel IA passe par Google ModelArmor pour la sécurité des contenus. Le plus dur a été de rendre un même pipeline robuste sur 9 schémas d'exercices très différents — chaque type a son générateur, son validateur et son renderer, tous pilotés par une config de template partagée.",
+        tagline: "Plateforme d’apprentissage du français par IA",
+        p1: "Correctia permet aux enseignants de créer des classes et de partager des devoirs de français. Les élèves reçoivent des corrections grammaticales, des suggestions rédactionnelles et un retour personnalisé par IA.",
+        p2: "J’ai contribué aux fonctions d’écriture par IA et aux abonnements Stripe avec SvelteKit, Node.js et FastAPI, sur une plateforme utilisée par plus de 300 inscrits.",
       },
       establo: {
         tagline: "Dashboard DeFi · Solana",
-        p1: "Un dashboard DeFi en production pour un stablecoin à double garantie sur Solana, actuellement à plus de 50M$ en TVL. L'interface permet de mint, redeem et staker EUSD contre plusieurs types de collatéraux dans un seul flux, avec prix oracle en direct et confirmation on-chain.",
+        p1: "Un dashboard DeFi pour un stablecoin à double garantie sur Solana, avec des workflows de mint, redeem et stake, une tarification en direct et la confirmation on-chain.",
         p2: "J'ai construit le front en Next.js avec Tailwind, intégré le wallet adapter Solana pour la signature, et connecté le dashboard à des données on-chain indexées pour que les soldes et la TVL se mettent à jour sans rechargement. Le plus dur a été de rendre le flux mint/redeem aussi fluide qu'une app fintech classique.",
       },
       avatarverse: {
@@ -168,9 +171,9 @@ export const translations = {
         p2: "Sur le front j'ai utilisé React avec un viewer 3D léger et une intégration wallet multi-providers. J'ai beaucoup appris sur l'estimation de gas, la récupération d'erreurs et la conception d'UX pour des utilisateurs qui n'ont jamais signé une transaction on-chain.",
       },
       khalidbook: {
-        tagline: "Comptabilité multi-tenant · SaaS",
-        p1: "Plateforme de comptabilité multi-tenant pour 50+ entreprises et 100K+ transactions, avec permissions par rôle, comptabilité en partie double, et isolation des données par tenant au niveau de la base. Le produit gère les comptes de vraies entreprises — la justesse n'était pas négociable.",
-        p2: "Front en React avec React Query pour le cache, back en Node avec endpoints REST validés de bout en bout. J'ai passé beaucoup de temps sur la pipeline de génération de rapports — transformer des milliers d'écritures en PDF de bilan propres que les comptables peuvent vraiment utiliser.",
+        tagline: "Stocks & opérations · Logiciel métier",
+        p1: "J’ai développé un système de gestion des stocks et des opérations pour Khalid Book Depot, couvrant les workflows internes et l’administration quotidienne.",
+        p2: "Ce projet a traduit des besoins métier concrets en une application web maintenable.",
       },
       uetss: {
         tagline: "Adhésion & événements · Communauté",
@@ -178,16 +181,17 @@ export const translations = {
         p2: "Livré en Next.js avec MongoDB pour la flexibilité du schéma, déployé sur Vercel pour que l'équipe puisse pousser des mises à jour entre événements sans m'avoir d'astreinte. Le site a tenu plusieurs pics d'inscription sans perdre une seule requête.",
       },
       heartland: {
-        tagline: "Gestion patients · Santé",
-        p1: "Un système de gestion patients et rendez-vous pour une clinique de physiothérapie à Singapour — réservation calendrier, dossiers patients, notes de traitement et dashboard clinicien, tout construit autour de la façon dont l'équipe travaille vraiment.",
-        p2: "React avec MUI côté front pour itérer vite avec le propriétaire, Express côté back avec un store relationnel pour les patients. J'ai passé plus de temps à parler aux kinés qu'à coder — c'est ce qui a fait que le produit a marché.",
+        tagline: "E-commerce · Santé",
+        p1: "J’ai développé une plateforme e-commerce pour la clinique de physiothérapie Heartland Rehab, avec gestion des produits, blog et tableau de bord d’administration.",
+        p2: "Le projet facilite la gestion des produits et contenus en ligne de la clinique.",
       },
     },
     skills: {
       eyebrow: "// Tech que j'utilise",
       intro:
-        "Les outils que j'utilise au quotidien. Aucun n'est là pour le décor — chacun a livré quelque chose en production.",
+        "Technologies et pratiques que j’utilise pour développer des produits, intégrer l’IA et déployer des applications.",
       groups: {
+        ai: "IA & LLM",
         frontend: "Frontend",
         backend: "Backend",
         data: "Données",
@@ -199,7 +203,7 @@ export const translations = {
       intro:
         "Ouvert aux contrats freelance et aux postes à temps plein. Le moyen le plus rapide de me joindre est l'email.",
       elsewhere: "// Ailleurs",
-      footer: "© 2026 SAMMY · construit avec React + Vite",
+      footer: "© 2027 SAMMYY · construit avec React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {
@@ -212,13 +216,14 @@ export const translations = {
       work: "الأعمال",
       about: "حول",
       skills: "المهارات",
+      experience: "الخبرة",
       contact: "تواصل",
       resume: "السيرة الذاتية",
     },
     hero: {
       eyebrow: "// مهندس متكامل · لاهور · GMT+5",
       subtitle:
-        "أبني تطبيقات ويب إنتاجية من البداية للنهاية — من React في الواجهة إلى Node و Postgres في الخلفية. ثلاث سنوات من الخبرة، أُطلق بعناية.",
+        "أبني تطبيقات SaaS متكاملة وتطبيقات مدعومة بالذكاء الاصطناعي باستخدام React وNext.js وTypeScript وNode.js وPostgreSQL. لدي أكثر من ثلاث سنوات من الخبرة المهنية والعمل الحر مجتمعة.",
       viewWork: "شاهد أعمالي",
       getInTouch: "تواصل معي",
       available: "متاح للعمل الحر والوظائف بدوام كامل",
@@ -235,8 +240,8 @@ export const translations = {
     },
     about: {
       eyebrow: "// 3+ سنوات · إنتاج",
-      p1: "أنا عبد السامي — مهندس متكامل مقيم في لاهور، باكستان، بثلاث سنوات من الخبرة في بناء تطبيقات ويب إنتاجية للشركات الناشئة والوكالات وفرق Web3.",
-      p2: "أتقن جميع أجزاء النظام — React و Next.js في الواجهة، Node و Postgres في الخلفية، وخط النشر الذي يُطلق إلى الإنتاج. عملت على لوحات DeFi تنقل أموالاً حقيقية، وSaaS متعدد المستأجرين يعالج آلاف المعاملات، وأدوات صحية حيث الدقة ليست خياراً.",
+      p1: "أنا عبد السامي، مهندس برمجيات متكامل مقيم في لاهور، باكستان، ولدي أكثر من ثلاث سنوات من الخبرة المهنية والعمل الحر مجتمعة.",
+      p2: "أبني تطبيقات ويب إنتاجية تشمل التعلم بالذكاء الاصطناعي والاشتراكات وأنظمة الأعمال، وأعمل على الواجهات والخلفية وقواعد البيانات والنشر.",
       p3: "ما يهمني أكثر: الأساسيات. الأنواع، الاختبارات، الفهارس، المراقبة. كود يستطيع الفريق قراءته بعد عامين وفهمه فوراً.",
       yrsLabel: "سنوات إنتاج",
       productsLabel: "منتجات حية",
@@ -257,13 +262,13 @@ export const translations = {
       builtWith: "مبني بـ",
       live: "مشاهدة مباشرة",
       correctia: {
-        tagline: "منصة تعلم بالذكاء الاصطناعي · EdTech",
-        p1: "منصة تعلم تفاعلية مدعومة بالذكاء الاصطناعي يُنشئ فيها المعلمون تطبيقات تعليمية كاملة في دقائق — يختارون من 9 أنواع من التمارين (اختبارات، بطاقات تعليمية، سحب وإفلات، هندسة، صوت بفراغات، أشجار هرمية، معادلات رياضية، صور، إجابة شفهية)، وتولّد المنصة أسئلة سياقية عند الطلب عبر سلسلة نماذج OpenRouter متعددة (Grok → Claude → Gemini → GPT) مع تبديل تلقائي. الطلاب يتصفحون التطبيقات المنشورة، يبدؤون الجلسات، يحصلون على ردود فورية، ويتقدمون في نظام شارات من Silver إلى Master.",
-        p2: "مبنية على SvelteKit مع runes في Svelte 5 و Prisma فوق Postgres — 26 نموذجاً تغطي المستخدمين والتطبيقات والجلسات، ومحفظة مدمجة مع Stripe، ونظام دفع لكل حزمة. توليد الأسئلة يعمل في خلفية pg-boss حتى لا ينتظر المعلمون، وكل استدعاء AI يمر عبر Google ModelArmor للسلامة. الأصعب كان جعل خط توليد واحد متيناً عبر 9 مخططات تمارين مختلفة جداً — كل نوع له مولّده ومُدقّقه وعارضه، يعملون كلهم انطلاقاً من إعداد قالب مشترك.",
+        tagline: "منصة تعلم الفرنسية بالذكاء الاصطناعي",
+        p1: "تتيح Correctia للمعلمين إنشاء الصفوف ومشاركة واجبات الفرنسية، وتوفر للطلاب تصحيح القواعد واقتراحات الكتابة وملاحظات شخصية بالذكاء الاصطناعي.",
+        p2: "ساهمت في تطوير ميزات الكتابة بالذكاء الاصطناعي واشتراكات Stripe باستخدام SvelteKit وNode.js وFastAPI. تضم المنصة أكثر من 300 مستخدم مسجل.",
       },
       establo: {
         tagline: "لوحة DeFi · Solana",
-        p1: "لوحة DeFi إنتاجية لعملة مستقرة مزدوجة الضمان على Solana، حالياً بأكثر من 50M$ في TVL. الواجهة تتيح للمستخدمين mint و redeem و stake لـ EUSD مقابل أنواع متعددة من الضمانات في تدفق واحد، مع تسعير oracle مباشر وتأكيد on-chain.",
+        p1: "لوحة DeFi لعملة مستقرة مزدوجة الضمان على Solana، توفر عمليات mint وredeem وstake مع الأسعار المباشرة وتأكيد المعاملات على السلسلة.",
         p2: "بنيت الواجهة في Next.js مع Tailwind، ودمجت Solana wallet adapter للتوقيع، ووصلت اللوحة ببيانات on-chain مفهرسة لتحديث الأرصدة وTVL بدون إعادة تحميل. الأصعب كان جعل تدفق mint/redeem سلساً مثل تطبيق fintech عادي.",
       },
       avatarverse: {
@@ -272,9 +277,9 @@ export const translations = {
         p2: "في الواجهة استخدمت React مع viewer 3D خفيف، ودمج محفظة يدعم عدة موفرين. تعلمت الكثير عن تقدير الـgas واستعادة فشل المعاملات وتصميم UX لمستخدمين لم يوقعوا معاملة on-chain من قبل.",
       },
       khalidbook: {
-        tagline: "محاسبة متعددة المستأجرين · SaaS",
-        p1: "منصة محاسبة متعددة المستأجرين تخدم 50+ شركة و100K+ معاملة، بصلاحيات حسب الدور، ودفاتر مزدوجة القيد، وعزل بيانات لكل مستأجر على مستوى قاعدة البيانات. المنتج يدير دفاتر شركات حقيقية — الدقة ليست خياراً.",
-        p2: "بنيت الواجهة في React مع React Query للـcache، والخلفية في Node بنقاط REST مع تحقق من البداية للنهاية. أمضيت وقتاً طويلاً على خط توليد التقارير — تحويل آلاف القيود إلى PDF نظيفة يثق بها المحاسبون.",
+        tagline: "المخزون والعمليات · برمجيات الأعمال",
+        p1: "طورت نظاماً لإدارة المخزون والعمليات لمكتبة Khalid Book Depot، لدعم سير العمل اليومي والإدارة الداخلية.",
+        p2: "حوّلت متطلبات العمل العملية إلى تطبيق ويب قابل للصيانة.",
       },
       uetss: {
         tagline: "عضوية وفعاليات · مجتمع",
@@ -282,16 +287,17 @@ export const translations = {
         p2: "أطلقته على Next.js مع MongoDB لمرونة المخطط، ونشرته على Vercel ليتمكن الفريق من دفع التحديثات بدون أن أكون متاحاً على الطوارئ. الموقع تحمل عدة موجات تسجيل دون فقدان طلب واحد.",
       },
       heartland: {
-        tagline: "إدارة المرضى · صحة",
-        p1: "نظام إدارة مرضى ومواعيد لعيادة علاج طبيعي في سنغافورة — حجز التقويم، سجلات المرضى، ملاحظات العلاج، ولوحة الطبيب — مبني حول كيف يعمل الفريق فعلياً.",
-        p2: "React مع MUI في الواجهة للتطوير السريع مع مالك العيادة، وExpress في الخلفية مع تخزين علائقي للبيانات. أمضيت وقتاً مع المعالجين أكثر من الكود — وهذا ما جعل المنتج ينجح.",
+        tagline: "التجارة الإلكترونية · الصحة",
+        p1: "طورت منصة تجارة إلكترونية لعيادة العلاج الطبيعي Heartland Rehab، تشمل إدارة المنتجات والمدونة ولوحة الإدارة.",
+        p2: "يدعم المشروع إدارة منتجات العيادة ومحتواها على الإنترنت.",
       },
     },
     skills: {
       eyebrow: "// التقنيات التي أستخدمها",
       intro:
-        "أدوات أستخدمها يومياً. لا شيء منها للعرض — كل واحدة أطلقت شيئاً في الإنتاج.",
+        "تقنيات وممارسات هندسية أستخدمها لتطوير المنتجات ودمج الذكاء الاصطناعي والنشر.",
       groups: {
+        ai: "الذكاء الاصطناعي",
         frontend: "الواجهة",
         backend: "الخلفية",
         data: "البيانات",
@@ -303,7 +309,7 @@ export const translations = {
       intro:
         "متاح لعقود العمل الحر والوظائف بدوام كامل. أسرع طريقة للوصول إليّ هي البريد الإلكتروني.",
       elsewhere: "// روابط أخرى",
-      footer: "© 2026 سامي · مبني بـ React + Vite",
+      footer: "© 2027 SAMMYY · مبني بـ React + Vite",
       location: "لاهور، باكستان · GMT+5",
     },
     aria: {
@@ -316,13 +322,14 @@ export const translations = {
       work: "Lavori",
       about: "Chi sono",
       skills: "Competenze",
+      experience: "Esperienza",
       contact: "Contatti",
       resume: "CV",
     },
     hero: {
       eyebrow: "// Ingegnere Full-Stack · Lahore, PK · GMT+5",
       subtitle:
-        "Costruisco applicazioni web di produzione dall'inizio alla fine — da React sul front a Node e Postgres sul back. Tre anni d'esperienza, rilasciato con cura.",
+        "Sviluppo applicazioni SaaS full-stack e prodotti con AI usando React, Next.js, TypeScript, Node.js e PostgreSQL. Oltre tre anni di esperienza freelance e professionale complessiva.",
       viewWork: "Vedi i progetti",
       getInTouch: "Contattami",
       available: "Disponibile per freelance e ruoli a tempo pieno",
@@ -339,8 +346,8 @@ export const translations = {
     },
     about: {
       eyebrow: "// 3+ anni · in produzione",
-      p1: "Sono Abdul Sami — ingegnere full-stack con base a Lahore, in Pakistan, con tre anni d'esperienza nel costruire app web in produzione per startup, agenzie e team Web3.",
-      p2: "Sono a mio agio su tutto lo stack — React e Next.js sul front, Node e Postgres sul back, e la pipeline di deploy che porta in produzione. Ho lavorato su dashboard DeFi che muovono soldi veri, SaaS multi-tenant che gestiscono migliaia di transazioni, e strumenti sanitari dove la correttezza non si negozia.",
+      p1: "Sono Abdul Sami, software engineer full-stack con base a Lahore, in Pakistan, con oltre tre anni di esperienza freelance e professionale complessiva.",
+      p2: "Costruisco applicazioni web in produzione, dalle piattaforme didattiche con AI agli abbonamenti e ai sistemi aziendali complessi, dal frontend al deploy.",
       p3: "Quello che mi sta a cuore: i fondamentali noiosi. Tipi, test, indici, osservabilità. Codice che un compagno di squadra può leggere due anni dopo e capire subito.",
       yrsLabel: "anni in prod",
       productsLabel: "prodotti live",
@@ -361,13 +368,13 @@ export const translations = {
       builtWith: "Costruito con",
       live: "Vedi live",
       correctia: {
-        tagline: "Piattaforma di apprendimento AI · EdTech",
-        p1: "Una piattaforma di apprendimento interattiva basata sull'AI dove gli insegnanti creano app didattiche complete in pochi minuti — scegliendo uno di 9 tipi di esercizio (quiz, flashcard, drag-drop, geometria, audio con spazi, alberi gerarchici, equazioni, image-based, risposta orale), con generazione di domande contestuali su richiesta tramite una catena multi-modello OpenRouter (Grok → Claude → Gemini → GPT) e fallback automatico. Gli studenti sfogliano le app pubblicate, avviano sessioni, ricevono feedback istantaneo, e progrediscono in un sistema di badge da Silver a Master.",
-        p2: "Costruito su SvelteKit con le rune di Svelte 5 e Prisma su Postgres — 26 modelli che coprono utenti, app, sessioni, un wallet integrato con Stripe e una fatturazione a pacchetto. La generazione delle domande gira in background con pg-boss così gli insegnanti non aspettano, e ogni chiamata AI passa per Google ModelArmor per la sicurezza dei contenuti. La parte più dura è stata rendere una sola pipeline robusta su 9 schemi di esercizi molto diversi — ogni tipo ha il suo generatore, validatore e renderer, tutti guidati da una config di template condivisa.",
+        tagline: "Piattaforma di francese con AI",
+        p1: "Correctia permette ai docenti di creare classi e condividere compiti di francese. Gli studenti ricevono correzioni grammaticali, suggerimenti di scrittura e feedback personalizzato con AI.",
+        p2: "Ho contribuito alle funzionalità di scrittura con AI e agli abbonamenti Stripe usando SvelteKit, Node.js e FastAPI. La piattaforma conta oltre 300 utenti registrati.",
       },
       establo: {
         tagline: "Dashboard DeFi · Solana",
-        p1: "Una dashboard DeFi di produzione per una stablecoin a doppia garanzia su Solana, attualmente oltre 50M$ in TVL. L'interfaccia permette mint, redeem e stake di EUSD contro più tipi di collaterale in un singolo flusso, con prezzi oracle in tempo reale e conferma on-chain.",
+        p1: "Dashboard DeFi per una stablecoin con doppia garanzia su Solana, con flussi di mint, redeem e stake, prezzi in tempo reale e conferma on-chain.",
         p2: "Front-end in Next.js con Tailwind, wallet adapter Solana per le firme, dashboard collegata a dati on-chain indicizzati così bilanci e TVL si aggiornano senza ricaricare. La parte più dura è stata rendere il flusso mint/redeem fluido come un'app fintech qualunque.",
       },
       avatarverse: {
@@ -376,9 +383,9 @@ export const translations = {
         p2: "Sul front React con un viewer 3D leggero e integrazione wallet multi-provider. Ho imparato molto su gas estimation, recupero di transazioni fallite e UX per utenti che non hanno mai firmato una transazione on-chain.",
       },
       khalidbook: {
-        tagline: "Contabilità multi-tenant · SaaS",
-        p1: "Piattaforma di contabilità multi-tenant per 50+ aziende e 100K+ transazioni, con permessi per ruolo, partita doppia e isolamento dati per tenant a livello DB. Il prodotto gestisce i conti di aziende vere — la correttezza non era negoziabile.",
-        p2: "Front in React con React Query per il cache, back in Node con REST validati end-to-end. Ho passato molto tempo sulla pipeline di reporting — trasformare migliaia di scritture in PDF di bilancio puliti che i commercialisti possono davvero usare.",
+        tagline: "Inventario e operazioni · Software aziendale",
+        p1: "Ho sviluppato un sistema di inventario e gestione operativa per Khalid Book Depot, a supporto delle attività quotidiane e dell'amministrazione interna.",
+        p2: "Il progetto ha tradotto esigenze aziendali concrete in un'applicazione web manutenibile.",
       },
       uetss: {
         tagline: "Iscrizioni & eventi · Community",
@@ -386,16 +393,17 @@ export const translations = {
         p2: "Rilasciato in Next.js con MongoDB per la flessibilità di schema, deployato su Vercel così il team può aggiornare senza che io sia di turno. Ha retto a più picchi di iscrizioni senza perdere una richiesta.",
       },
       heartland: {
-        tagline: "Gestione pazienti · Sanità",
-        p1: "Sistema di gestione pazienti e appuntamenti per una clinica di fisioterapia a Singapore — calendario, schede paziente, note di trattamento e dashboard per i clinici, tutto pensato su come lo staff lavora davvero.",
-        p2: "React con MUI sul front per iterare veloce col proprietario, Express sul back con store relazionale per i dati pazienti. Ho passato più tempo a parlare coi fisioterapisti che a scrivere codice — ed è quello che ha fatto funzionare il prodotto.",
+        tagline: "E-commerce · Sanità",
+        p1: "Ho sviluppato una piattaforma e-commerce per Heartland Rehab, clinica di fisioterapia, con gestione prodotti, blog e dashboard amministrativa.",
+        p2: "Il progetto supporta la gestione online di prodotti e contenuti della clinica.",
       },
     },
     skills: {
       eyebrow: "// Tech che uso",
       intro:
-        "Strumenti che uso ogni giorno. Niente di vetrina — ognuno ha rilasciato qualcosa in produzione.",
+        "Tecnologie e pratiche di ingegneria che uso per sviluppare prodotti, integrare l'AI e fare deploy.",
       groups: {
+        ai: "AI e LLM",
         frontend: "Frontend",
         backend: "Backend",
         data: "Dati",
@@ -407,7 +415,7 @@ export const translations = {
       intro:
         "Disponibile per contratti freelance e ruoli a tempo pieno. Il modo più veloce per raggiungermi è l'email.",
       elsewhere: "// Altrove",
-      footer: "© 2026 SAMMY · costruito con React + Vite",
+      footer: "© 2027 SAMMYY · costruito con React + Vite",
       location: "Lahore, PK · GMT+5",
     },
     aria: {
